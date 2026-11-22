@@ -140,3 +140,7 @@ The MCP server uses the MCP SDK, and the vault's authoring tools are Python. The
 - The canvas is a reading view: a drawing is saved as a canvas file for Obsidian, and notes are written through the MCP server or in Obsidian. A drawing shows up to four notes around any one note, and the side panel lists every relation.
 - Publish and import were run against the sync service started locally, with the plugin built from its source. The hosted service was not part of that run.
 - This repository is the record and its software; the simulation itself is developed separately.
+
+---
+
+<sub>A [Kootru Labs](https://kootru.com) project.</sub>
